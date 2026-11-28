@@ -15,7 +15,7 @@ Building intelligent systems where robotics, cybersecurity, AI, and embedded ele
 ## 🚀 Engineering Focus
 
 <p align="center">
-![VLSI](https://shields.io)
+
 ![Embedded Systems](https://img.shields.io/badge/Embedded%20Systems-000000?style=for-the-badge)
 ![Robotics](https://img.shields.io/badge/Robotics-0A66C2?style=for-the-badge)
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-EA4335?style=for-the-badge)
