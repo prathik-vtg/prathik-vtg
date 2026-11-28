@@ -35,6 +35,7 @@ University: JNNCE, Shimoga
 Graduation: 2027
 
 Passion:
+  - VLSI
   - Embedded Systems
   - Autonomous Robotics
   - Cybersecurity
