@@ -4,9 +4,9 @@
 
 ### Hardware × Software Engineer
 
-Building intelligent systems where robotics, cybersecurity, AI, and embedded electronics converge.
+Building intelligent systems where VLSI,robotics, cybersecurity, AI, and embedded electronics converge.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&width=600&lines=Embedded+Systems+Engineer;Cybersecurity+Builder;Robotics+Developer;Full+Stack+Product+Engineer;Turning+Ideas+Into+Products" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&width=600&lines=VLSI;Embedded+Systems+Engineer;Cybersecurity+Builder;Robotics+Developer;Full+Stack+Product+Engineer;Turning+Ideas+Into+Products" />
 
 </div>
 
